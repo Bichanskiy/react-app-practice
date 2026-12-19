@@ -1,6 +1,5 @@
 import {useCards, useUpdateCardLocation} from "../hooks/useCards.js";
-import {SectionHeader} from "./TopSectionStyle.jsx";
-import {WeightBadge} from "../bottom/CardItemStyle.jsx";
+import {SectionHeader, TotalWeight} from "./TopSectionStyle.jsx";
 import {CardItem} from "../bottom/CardItem.jsx";
 import {Container} from "./PlusSectionStyle.jsx";
 
@@ -31,7 +30,7 @@ export const PlusSection = () => {
         >
             <SectionHeader>
                 <h2>Плюсы</h2>
-                <WeightBadge>{count()}</WeightBadge>
+                <TotalWeight>{count()}</TotalWeight>
             </SectionHeader>
             {cards.filter(card => card.location == "plus")
                 .map(card => (

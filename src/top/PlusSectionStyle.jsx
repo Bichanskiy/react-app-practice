@@ -12,7 +12,6 @@ export const Container = styled.div`
     color: #064e3b;
 
     h2 {
-        margin: 0 0 8px 0;
         color: #00916E;
     }
 `;

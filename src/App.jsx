@@ -6,7 +6,7 @@ const MainCointainer = styled.div`
     display: flex;
     flex-direction: column;
     height: 98vh;
-    background-color: #f8fafc
+    background-color: #f8fafc;
 `;
 
 function App() {
