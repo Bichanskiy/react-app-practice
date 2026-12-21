@@ -16,7 +16,7 @@ export const useCreateCard = () => {
         mutationFn: ({title, weight}) => {
             return createCard(title, weight)
         }, onSuccess: () => {
-            client.invalidateQueries({queryKey: ["cards"]})
+            client.invalidateQueries(["cards"])
         }
     })
 }

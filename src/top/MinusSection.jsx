@@ -31,7 +31,7 @@ export const MinusSection = () => {
                 <h2>Минусы</h2>
                 <TotalWeight>{count()}</TotalWeight>
             </SectionHeader>
-            {cards.filter(card => card.location == "minus")
+            {cards.filter(card => card.location === "minus")
                 .map(card => (
                     <CardItem
                         key={card.id}
