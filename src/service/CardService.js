@@ -4,7 +4,7 @@ const CARD_KEY = "cards"
 export const getAllCards = () => {
     let cards = localStorage.getItem(CARD_KEY)
     if (cards == null) {
-        return [] // мы получаем JSON строку, возвращем ничего если пустая
+        return [] // получаем JSON строку, возвращем путой массив если она пустая
     }
     else {
         return JSON.parse(cards)
@@ -21,7 +21,7 @@ export const createCard = (title, weight) => {
 export const updateCardLocation = (id, newLocation) => {
     let cards = getAllCards()
     for (let i = 0; i < cards.length; i++) {
-        if (cards[i].id != id){
+        if (cards[i].id !== id){
             continue
         }
         else {
